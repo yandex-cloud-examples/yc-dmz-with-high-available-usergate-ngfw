@@ -6,7 +6,7 @@ variable "cloud_id" {
 variable "az_name_list" {
   type        = list(string)
   description = "List of availability zone names for resources"
-  default     = ["ru-central1-a", "ru-central1-b"]
+  default     = ["ru-central1-a", "ru-central1-f"]
 }
 
 variable "security_segment_names" {
